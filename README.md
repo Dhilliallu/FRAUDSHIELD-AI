@@ -1,0 +1,1 @@
+FraudShield AI is an explainable AI-powered payment fraud detection system that analyzes transaction, card, device, and behavioral patterns to identify suspicious transactions. It uses CatBoost for fraud prediction, risk scoring for decision-making, and SHAP to explain the factors behind each prediction, enabling smarter and more transparent ALLOW, VERIFY, or HOLD decisions.
